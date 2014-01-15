@@ -13,3 +13,7 @@ Unless native emacs user, change the default keyboard layout from emacs to windo
 ### After installing SDRu Packages
 1. Add setupsdru('location of support package'); to startup.m
 2. Add with subfolders 'location of sdru folder in support package location' to your path, and then save path.m to the same location where startup.m is location
+Recommended way:
+    addpath(genpath('location of support package root'));savepath('~/path.m')
+
+
