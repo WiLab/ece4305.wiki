@@ -17,6 +17,6 @@ Unless native emacs user, change the default keyboard layout from emacs to windo
 Recommended way (In MATLAB):
 
 `!echo "setupsdru('location of support package');" >> ~/startup.m`
-`addpath(genpath('location of support package root'));savepath('~/path.m')`
+`addpath(genpath('location of support package'));savepath('~/path.m')`
 
 
