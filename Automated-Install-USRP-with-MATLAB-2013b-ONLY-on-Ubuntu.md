@@ -33,7 +33,7 @@ Type: `findsdru`
 
 You should receive a status message with 'Success'
 
-###Making life earier###
+###Making life easier###
 Instead of typing the full path everytime for MATLAB 2013a, you can add a shortcut. Simply add the following line to the end of your `.bashrc` file located in your home directory
 
 `alias matlab2013a='/opt/MATLAB/R2013a/bin/matlab'`
