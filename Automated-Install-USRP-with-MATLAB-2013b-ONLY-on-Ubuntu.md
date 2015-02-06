@@ -13,10 +13,10 @@ Go to tmp
 `cd /tmp`
 
 Get necessary files
-`wget users.wpi.edu/~traviscollins/tools/ECE4305_Installer.tar.gz`
+`wget users.wpi.edu/~traviscollins/tools/ECE4305_Installer_2013a.tar.gz`
 
 Unpack files
-`tar zxvf ECE4305_Installer.tar.gz`
+`tar zxvf ECE4305_Installer_2013a.tar.gz`
 
 Go into new folder
 `cd ECE4305_Installer`
