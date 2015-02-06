@@ -32,3 +32,12 @@ Start MATLAB: `/opt/MATLAB/R2013a/bin/matlab&`
 Type: `findsdru`
 
 You should receive a status message with 'Success'
+
+###Making life earier###
+Instead of typing the full path everytime for MATLAB 2013a, you can add a shortcut. Simply add the following line to the end of your `.bashrc` file located in your home directory
+
+`alias matlab2013a='/opt/MATLAB/R2013a/bin/matlab'`
+
+Now simply type `matlab2013a` to start MATLAB 2013a.  Please note you will have to reopen the current terminal for the command to become available
+
+
