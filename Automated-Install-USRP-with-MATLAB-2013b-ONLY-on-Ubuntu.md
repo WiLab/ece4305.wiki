@@ -27,7 +27,7 @@ Begin Install
 ###When done###
 Go the home directory `cd`, this is the directory MATLAB should always be started from
 
-Start MATLAB: `matlab&`
+Start MATLAB: `/opt/MATLAB/R2013a/bin/matlab&`
 
 Type: `findsdru`
 
