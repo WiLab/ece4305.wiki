@@ -16,6 +16,6 @@ Pull files: `rsync username@wpi.edu:~/ece4305 ece4305`
 Backup files: `rsync ece4305 username@wpi.edu:~/ece4305`
 
 ### Aliases to make things easy
-`echo "alias filer_push='rsync ece4305 username@wpi.edu:~/ece4305'"`>>~/.bashrc  
-`echo "alias filer_pull='rsync username@wpi.edu:~/ece4305 ece4305'"`>>~/.bashrc  
+`echo "alias filer_push='rsync ece4305 username@wpi.edu:~/ece4305'">>~/.bashrc`  
+`echo "alias filer_pull='rsync username@wpi.edu:~/ece4305 ece4305'">>~/.bashrc`  
 
