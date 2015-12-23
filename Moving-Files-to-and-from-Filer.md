@@ -1,6 +1,6 @@
 Since the Linux machines do not have filer drives mapped, we need to use alternative means to save and retrieve files from filer.
 
-## Step 1: Setup SSH Keys
+### Step 1: Setup SSH Keys
 `ssh-keygen -t rsa -C "your_email@wpi.edu"`
 
 ## Step 2: Send Key to CCC Servers
